@@ -11,9 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Security - high and critical dependency advisories in the JavaScript workspaces
 
 - `bun audit` reported 1 critical and 66 high advisories. After this change it reports none at high or critical level.
-- `editor-desktop` moves `electron` from ^41.10.3 to ^42.11.16. Version 41 has no fix for the advisory fixed in 42.11.16.
+- `editor-desktop` moves `electron` from ^41.10.3 to ^42.11.16. Version 41 has no fix for the advisory
+  fixed in 42.11.16.
 - `viewer-hosted` moves `wrangler` to ^4.170.0. The new `miniflare` takes `sharp` 0.35.5 and `undici` 7.x.
-- The root `overrides` pin `tar` to ^8.0.0 and `ws` to ^8.23.0. `app-builder-lib` 26.18.0 and `miniflare` 4.20260730.0 are the latest releases and still pin `tar` 7 and `ws` 8.21.0.
+- The root `overrides` pin `tar` to ^8.0.0 and `ws` to ^8.23.0. `app-builder-lib` 26.18.0 and
+  `miniflare` 4.20260730.0 are the latest releases and still pin `tar` 7 and `ws` 8.21.0.
 - `bun audit fix` updates `xmldom`, `adm-zip`, `fast-uri`, `js-yaml`, `cross-spawn` and `vite` inside their ranges.
 - Six moderate or low advisories remain (vitest, minimatch, vite 6.4.4, katex).
 
