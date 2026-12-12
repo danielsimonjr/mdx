@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Lockfile refresh clears the high and critical advisories reported by `bun audit` (cross-spawn and 2 other packages). No dependency range and no source file changed.
+
 ### Security - high and critical dependency advisories in the JavaScript workspaces
 
 - `bun audit` reported 1 critical and 66 high advisories. After this change it reports none at high or critical level.
